@@ -1,0 +1,19 @@
+import clsx from "clsx";
+
+type ContainerProps = {
+  className?: string;
+  children: React.ReactNode;
+};
+
+export default function Container({ className, children }: ContainerProps) {
+  return (
+    <div
+      className={clsx(
+        "mx-auto w-full container px-4 md:px-6 lg:px-8",
+        className
+      )}
+    >
+      {children}
+    </div>
+  );
+}
